@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT KOMPONENTE</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0a0a23, #1a0033);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: #a855f7;
+    font-size: 42px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 20px;
+    background: #e5e5e5;
+    color: black;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #a855f7;
+    color: white;
+}
+
+/* SHOP */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    color: #a855f7;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #a855f7;
+    color: white;
+    cursor: pointer;
+}
+
+/* CONTACT */
+.contact {
+    padding: 20px;
+    text-align: center;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    margin: 20px;
+}
+
+.contact h2 {
+    color: #a855f7;
+    font-size: 32px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>IT KOMPONENTE</h1>
+    <p>Prodaja i servis IT opreme</p>
+</header>
+
+<div class="menu">
+    <a href="#">Početna</a>
+    <a href="#">Shop</a>
+    <a href="#">Akcije</a>
+    <a href="#">O nama</a>
+    <a href="#contact">Kontakt</a>
+</div>
+
+<!-- PRODUCTS SECTION -->
+<section class="products">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="ASUS ROG STRIX Laptop">
+        <h3>ASUS ROG STRIX</h3>
+        <p>120Hz G-Sync, INTEL i7-7700HQ, GTX 1060 6GB, 16GB DDR4</p>
+        <div class="price">399€</div>
+        <button>Kupi</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="ACER SWIFT X Laptop">
+        <h3>ACER SWIFT X</h3>
+        <p>RTX 3050, RYZEN 5 5600U, 16GB DDR4, NVMe 512GB</p>
+        <div class="price">499€</div>
+        <button>Kupi</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="HP OMEN Laptop">
+        <h3>HP OMEN</h3>
+        <p>144Hz, RTX 2060, INTEL i7-9750H, 16GB DDR4, SSD 1TB</p>
+        <div class="price">550€</div>
+        <button>Kupi</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="HP PC">
+        <h3>HP PC</h3>
+        <p>RYZEN 3 3250U, VEGA 3, 8GB DDR4, NVMe 256GB</p>
+        <div class="price">180€</div>
+        <button>Kupi</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Gaming PC PNY">
+        <h3>GAMING PC</h3>
+        <p>PNY GTX 1660, INTEL i3-10105F, 16GB DDR4, SSD/HDD</p>
+        <div class="price">350€</div>
+        <button>Kupi</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Gaming PC ZOTAC">
+        <h3>GAMING PC</h3>
+        <p>ZOTAC RTX 3060 TI, RYZEN 5 3600, 16GB DDR4, SSD/HDD</p>
+        <div class="price">599€</div>
+        <button>Kupi</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Gaming PC LIAN LI">
+        <h3>GAMING PC LIAN LI</h3>
+        <p>AMD RX 6800 16GB, RYZEN 7 3700X, 16GB DDR4</p>
+        <div class="price">699€</div>
+        <button>Kupi</button>
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+    <h2>Kontakt</h2>
+    <p><strong>Adresa:</strong> Belišće, Antuna Gustava Matoša 1a</p>
+    <p><strong>Vlasnik:</strong> Mihael Takalić</p>
+    <p><strong>Telefon:</strong> 092 379 7357</p>
+</section>
+
+<footer>
+    © 2026 IT KOMPONENTE
+</footer>
+
+</body>
+</html>
